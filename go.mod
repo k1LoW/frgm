@@ -1,6 +1,6 @@
 module github.com/k1LoW/frgm
 
-go 1.20
+go 1.25.0
 
 require (
 	github.com/BurntSushi/toml v1.2.1
@@ -37,7 +37,7 @@ require (
 	github.com/subosito/gotenv v1.4.2 // indirect
 	golang.org/x/sys v0.6.0 // indirect
 	golang.org/x/term v0.0.0-20220526004731-065cf7ba2467 // indirect
-	golang.org/x/text v0.5.0 // indirect
+	golang.org/x/text v0.39.0 // indirect
 	gopkg.in/ini.v1 v1.67.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
