@@ -1,5 +1,10 @@
 # Changelog
 
+## [v0.11.1](https://github.com/k1LoW/frgm/compare/v0.11.0...v0.11.1) - 2027-01-02
+
+- Migrate golangci-lint config to v2 by @k1LoW in https://github.com/k1LoW/frgm/pull/40
+- Bump golang.org/x/text from 0.5.0 to 0.39.0 by @dependabot[bot] in https://github.com/k1LoW/frgm/pull/39
+
 ## [v0.11.0](https://github.com/k1LoW/frgm/compare/v0.10.0...v0.11.0) - 2023-04-04
 - Use octocov by @k1LoW in https://github.com/k1LoW/frgm/pull/31
 - Fix dead img link by @kenchan in https://github.com/k1LoW/frgm/pull/32
